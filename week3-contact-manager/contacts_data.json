@@ -1,0 +1,16 @@
+{
+    "venu": {
+        "phone": "9988776655",
+        "email": "venu@gmail.com",
+        "address": "Bengalore",
+        "group": "Friends",
+        "updated_at": "2025-12-30T19:38:13.946974"
+    },
+    "prasad": {
+        "phone": "8877665599",
+        "email": "prasad12@gmail.com",
+        "address": "Andra",
+        "group": "Friends",
+        "updated_at": "2025-12-30T19:39:24.681092"
+    }
+}
